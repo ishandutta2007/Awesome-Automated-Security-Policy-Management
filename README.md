@@ -40,67 +40,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The global Network Security Policy Management (NSPM) and automated security policy market is valued at approximately **$2.3B–$3.0B** for core software (within a broader **$8.9B+** security automation ecosystem), growing at ~7–13% CAGR. The sector is **moderately fragmented**: large network security incumbents (Palo Alto Networks, Fortinet, Zscaler) dominate bundled firewall and SASE policy management, while specialized NSPM vendors (Tufin, AlgoSec, FireMon) and cloud-native policy-as-code platforms (Styra, Permit.io) compete on multi-vendor orchestration and developer-first authorization.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[Zscaler Automated Policy Management (Zero Trust Exchange)](https://zscaler.com)**  
-
-  AI-powered policy automation engine recommending and enforcing granular Zero-Trust access, firewall, DLP, and segmentation rules based on real-time user, device, and application context.
-
-
-
-- **[Tufin (Orchestration Suite)](https://tufin.com)**  
-
-  Enterprise Network Security Policy Management (NSPM) platform automating firewall rule provisioning, risk analysis, continuous compliance auditing, and hybrid cloud segmentation.
-
-
-
-- **[AlgoSec](https://algosec.com)**  
-
-  Intelligent security policy management suite providing zero-touch firewall change automation, application-centric connectivity mapping, and rule cleanup across on-prem and cloud networks.
-
-
-
-- **[FireMon](https://firemon.com)**  
-
-  Real-time network security policy management platform offering continuous firewall rule optimization, automated change workflows, and hybrid cloud security posture enforcement.
-
-
-
-- **[Styra (Styra DAS)](https://styra.com)**  
-
-  Enterprise control plane for Open Policy Agent (OPA) enabling centralized policy authoring, impact analysis, decision logging, and distribution across Kubernetes, Envoy, and microservices.
-
-
-
-- **[Palo Alto Networks Panorama & Strata Cloud Manager](https://paloaltonetworks.com)**  
-
-  Centralized firewall management and AI-driven policy operations platform automating rule optimization, Best Practice Assessments (BPA), and consistent policy deployment across NGFWs and Prisma Access.
-
-
-
-- **[Fortinet FortiManager](https://fortinet.com)**  
-
-  Centralized policy and device management console automating firewall rule orchestration, zero-touch provisioning, and Security Fabric compliance across distributed FortiGate fleets.
-
-
-
-- **[Skybox Security](https://skyboxsecurity.com)**  
-
-  Security posture and policy management platform modeling hybrid network topologies to validate firewall changes, uncover attack paths, and prioritize vulnerability remediation.
-
-
-
-- **[Forward Networks (Forward Enterprise)](https://forwardnetworks.com)**  
-
-  Mathematical network digital twin platform verifying end-to-end reachability, firewall security policies, and compliance invariants across multi-vendor and multi-cloud networks.
-
-
-
-- **[Permit.io](https://permit.io)**  
-
-  Full-stack policy-as-code and permissions management platform built on OPA and Cedar offering centralized RBAC, ABAC, and ReBAC policy lifecycle management for applications and APIs.
+| Platform | Description | Starting Price | Free Tier / Trial Limit | Company Size (Rev / Val) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palo Alto Networks Panorama & Strata Cloud Manager](https://paloaltonetworks.com)** | Centralized firewall management and AI-driven policy operations automating rule optimization, BPA, and consistent deployment across NGFWs and Prisma Access. | ~$1,000/yr (Panorama VM-Series base) | 30-day free trial (Strata Cloud Manager / NGFW evaluation) | ~$8.0B+ ARR |
+| **[Fortinet FortiManager](https://fortinet.com)** | Centralized policy and device management console automating firewall rule orchestration, zero-touch provisioning, and Security Fabric compliance. | ~$1,600/yr (FortiManager VM-10G) | 15-day free trial (FortiManager VM evaluation, up to 10 devices) | ~$5.3B+ rev |
+| **[Zscaler Automated Policy Management](https://zscaler.com)** | AI-powered policy automation engine recommending and enforcing granular Zero-Trust access, firewall, DLP, and segmentation rules. | ~$5/user/mo (ZIA/ZPA base tier) | 30-day guided enterprise PoC trial | ~$2.1B+ ARR |
+| **[Tufin (Orchestration Suite)](https://tufin.com)** | Enterprise NSPM platform automating firewall rule provisioning, risk analysis, continuous compliance auditing, and hybrid cloud segmentation. | ~$15,000/yr (per-device tier) | 30-day scoped enterprise PoC trial | ~$115M rev ($570M acq.) |
+| **[AlgoSec](https://algosec.com)** | Intelligent security policy management suite providing zero-touch firewall change automation, application connectivity mapping, and rule cleanup. | ~$15,000/yr (Horizon base tier) | 30-day guided enterprise PoC trial | ~$100M+ est. rev |
+| **[FireMon](https://firemon.com)** | Real-time NSPM platform offering continuous firewall rule optimization, automated change workflows, and hybrid cloud security posture enforcement. | ~$12,000/yr (Security Manager base) | 30-day scoped enterprise PoC trial | ~$83M ARR |
+| **[Forward Networks (Forward Enterprise)](https://forwardnetworks.com)** | Mathematical network digital twin platform verifying end-to-end reachability, firewall security policies, and compliance invariants across multi-cloud networks. | ~$25,000/yr (enterprise node tier) | 14-day guided enterprise PoC trial | ~$65M est. rev ($300M+ val.) |
+| **[Skybox Security](https://skyboxsecurity.com)** | Security posture and policy management platform modeling hybrid network topologies to validate firewall changes and uncover attack paths. | ~$20,000/yr (per-firewall/asset tier) | 30-day guided enterprise PoC trial | ~$60M est. ARR |
+| **[Styra (Styra DAS)](https://styra.com)** | Enterprise control plane for Open Policy Agent (OPA) enabling centralized policy authoring, impact analysis, decision logging, and distribution. | $250/mo (Pro tier) | Free forever: up to 2 K8s clusters or 10 nodes | ~$20M est. ARR |
+| **[Permit.io](https://permit.io)** | Full-stack policy-as-code and permissions management platform built on OPA and Cedar offering centralized RBAC, ABAC, and ReBAC lifecycle management. | $99/mo (Pro tier) | Free forever: 1,000 MAUs, 20 tenants, 3 envs, unlimited checks | ~$8M est. ARR |
 
 
 
