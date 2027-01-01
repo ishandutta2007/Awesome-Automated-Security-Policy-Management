@@ -1,6 +1,17 @@
-# Awesome-Automated-Security-Policy-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Automated Security Policy Management — Policy-as-Code, NSPM & Formal Network Verification Banner" />
+</p>
 
-## Top Automated Security Policy Management Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Automated-Security-Policy-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Automated-Security-Policy-Management?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🛡️ Awesome Automated Security Policy Management
+
+## 🚀 Top Automated Security Policy Management, Policy-as-Code & NSPM Ecosystem
 
 
 
@@ -28,15 +39,15 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [SaaS/Hosted Platforms](#%EF%B8%8F-saashosted-platforms)
+- [Open-Source GitHub Projects](#%EF%B8%8F-open-source-github-projects)
+- [How to Contribute](#-how-to-contribute)
+- [Star History](#-star-history)
+- [Disclaimer](#%EF%B8%8F-disclaimer)
+- [Support](#-support)
 
 
 
@@ -129,7 +140,7 @@ The global Network Security Policy Management (NSPM) and automated security poli
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -147,8 +158,16 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Automated-Security-Policy-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Automated-Security-Policy-Management&type=date&legend=top-left)
 
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## 💖 Support
+
+Thank you for exploring this repository! If you find this curated list of Automated Security Policy Management, Policy-as-Code, and NSPM tools helpful, please consider **starring, forking, and sharing** it with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
