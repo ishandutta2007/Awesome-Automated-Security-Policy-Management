@@ -61,119 +61,67 @@ The global Network Security Policy Management (NSPM) and automated security poli
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-
-
-- **[Open Policy Agent (OPA)](https://github.com)**  
-
-  CNCF graduated general-purpose policy-as-code engine (Rego) providing unified, declarative policy evaluation across Kubernetes, Envoy, Terraform, APIs, and CI/CD pipelines.
-
-
-
-- **[Batfish](https://github.com)**  
-
-  Industry-leading open-source network configuration analysis and formal verification engine that validates firewall ACLs, routing policies, and end-to-end reachability before deployment.
-
-
-
-- **[Aerleon](https://github.com)**  
-
-  Community-maintained successor to Google Capirca providing declarative, policy-as-code firewall rule generation, optimization, and compilation across Palo Alto, Cisco, Juniper, iptables, and cloud platforms.
-
-
-
-- **[Google Capirca](https://github.com)**  
-
-  Open-source multi-platform ACL and network security policy compiler translating human-readable service and network definitions into vendor-specific firewall rulesets.
-
-
-
-- **[Kyverno (CNCF)](https://github.com)**  
-
-  Kubernetes-native open-source policy engine enabling platform teams to validate, mutate, generate, and clean up cluster resources and security policies using standard YAML.
-
-
-
-- **[Cedar Policy (AWS)](https://github.com)**  
-
-  Open-source, formally verifiable authorization policy language and evaluation engine designed for fast, expressive, and auditable access control policies.
-
-
-
-- **[Cerbos](https://github.com)**  
-
-  Stateless, self-hosted Policy Decision Point (PDP) enabling decoupled, GitOps-managed YAML security policies (RBAC/ABAC) with built-in automated policy testing.
-
-
-
-- **[Permit.io OPAL (Open Policy Administration Layer)](https://github.com)**  
-
-  Open-source real-time policy and data administration layer synchronizing distributed OPA and Cedar engines across microservices in response to Git commits and API events.
-
-
-
-- **[Cilium & Tetragon](https://github.com)**  
-
-  eBPF-powered cloud-native networking and runtime security suite enforcing declarative L3–L7 network policies and kernel-level process/socket security rules without iptables overhead.
-
-
-
-- **[Cloud Custodian (CNCF)](https://github.com)**  
-
-  CNCF rules-engine-as-code for real-time cloud security policy enforcement, automated resource quarantine, encryption checks, and tag governance across AWS, Azure, and GCP.
-
-
-
-- **[Conftest](https://github.com)**  
-
-  Open-source utility built on OPA/Rego for writing and running automated policy-as-code tests against structured configuration files (Terraform, Kubernetes, Dockerfiles, JSON/YAML).
-
-
-
-- **[Checkov (Bridgecrew / Palo Alto)](https://github.com)**  
-
-  Static analysis policy-as-code scanner evaluating Terraform, CloudFormation, Kubernetes, and Helm configurations against 1,000+ built-in security policies in CI/CD.
-
-
-
-- **[Casbin](https://github.com)**  
-
-  Versatile open-source authorization library supporting ACL, RBAC, ABAC, and ReBAC policy models across Go, Java, Node.js, Python, Rust, and .NET services.
-
-
-
-- **[OpenFGA](https://github.com)**  
-
-  CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining Relationship-Based Access Control (ReBAC) and ABAC for dynamic, auditable security policies.
-
-
-
-- **[fw-policy-parser / Firewall-Rule-Analyzer](https://github.com)**  
-
-  Open-source utilities for parsing multi-vendor firewall configurations to automatically identify shadowed, redundant, unused, and overly permissive security rules.
-
-
-
-- **[Ansible (Firewall & Network Security Modules)](https://github.com)**  
-
+- **[Ansible (Firewall & Network Security Modules)](https://github.com/ansible/ansible)** [![GitHub stars](https://img.shields.io/github/stars/ansible/ansible?style=social&color=white)](https://github.com/ansible/ansible/stargazers)  
   Open-source IT automation engine featuring declarative modules (`panos`, `fortios`, `asa`, `iptables`, `nftables`) for idempotent security policy deployment and drift remediation.
 
+- **[Cilium](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+  eBPF-powered cloud-native networking and security suite enforcing declarative L3–L7 network policies without iptables overhead.
 
+- **[Casbin](https://github.com/casbin/casbin)** [![GitHub stars](https://img.shields.io/github/stars/casbin/casbin?style=social&color=white)](https://github.com/casbin/casbin/stargazers)  
+  Versatile open-source authorization library supporting ACL, RBAC, ABAC, and ReBAC policy models across Go, Java, Node.js, Python, Rust, and .NET services.
 
-### Additional Strong Open-Source Options
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+  CNCF graduated general-purpose policy-as-code engine (Rego) providing unified, declarative policy evaluation across Kubernetes, Envoy, Terraform, APIs, and CI/CD pipelines.
 
+- **[Checkov (Bridgecrew / Palo Alto)](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
+  Static analysis policy-as-code scanner evaluating Terraform, CloudFormation, Kubernetes, and Helm configurations against 1,000+ built-in security policies in CI/CD.
 
+- **[Kyverno (CNCF)](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+  Kubernetes-native open-source policy engine enabling platform teams to validate, mutate, generate, and clean up cluster resources and security policies using standard YAML.
 
-- **[Kubewarden (CNCF)](https://github.com)** for a WebAssembly-powered Kubernetes policy engine allowing teams to write policies in Rego, Rust, Go, or TypeScript.
+- **[Cloud Custodian (CNCF)](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+  CNCF rules-engine-as-code for real-time cloud security policy enforcement, automated resource quarantine, encryption checks, and tag governance across AWS, Azure, and GCP.
 
-- **[Gatekeeper (OPA Gatekeeper)](https://github.com)** for a customizable Kubernetes admission webhook enforcing OPA Rego constraint templates across clusters.
+- **[Permit.io OPAL (Open Policy Administration Layer)](https://github.com/permitio/opal)** [![GitHub stars](https://img.shields.io/github/stars/permitio/opal?style=social&color=white)](https://github.com/permitio/opal/stargazers)  
+  Open-source real-time policy and data administration layer synchronizing distributed OPA and Cedar engines across microservices in response to Git commits and API events.
 
-- **[nftables](https://github.com)** for modern, atomic Linux kernel packet filtering and declarative ruleset replacement without connection drops.
+- **[Gatekeeper (OPA Gatekeeper)](https://github.com/open-policy-agent/gatekeeper)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white)](https://github.com/open-policy-agent/gatekeeper/stargazers)  
+  Customizable Kubernetes admission webhook enforcing OPA Rego constraint templates across clusters.
 
-- **[NAPALM](https://github.com)** for unified Python multi-vendor network device configuration diffing, policy deployment, and atomic rollback.
+- **[Cedar Policy (AWS)](https://github.com/cedar-policy/cedar)** [![GitHub stars](https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white)](https://github.com/cedar-policy/cedar/stargazers)  
+  Open-source, formally verifiable authorization policy language and evaluation engine designed for fast, expressive, and auditable access control policies.
 
-- **[Regula (Fugue)](https://github.com)** for OPA/Rego-based Infrastructure-as-Code security policy validation across Terraform and CloudFormation.
+- **[Tetragon](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+  eBPF-based security observability and runtime enforcement engine for kernel-level process, file, and socket policy rules.
+
+- **[Cerbos](https://github.com/cerbos/cerbos)** [![GitHub stars](https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white)](https://github.com/cerbos/cerbos/stargazers)  
+  Stateless, self-hosted Policy Decision Point (PDP) enabling decoupled, GitOps-managed YAML security policies (RBAC/ABAC) with built-in automated policy testing.
+
+- **[OpenFGA](https://github.com/openfga/openfga)** [![GitHub stars](https://img.shields.io/github/stars/openfga/openfga?style=social&color=white)](https://github.com/openfga/openfga/stargazers)  
+  CNCF-incubating, Zanzibar-inspired fine-grained authorization engine combining Relationship-Based Access Control (ReBAC) and ABAC for dynamic, auditable security policies.
+
+- **[Conftest](https://github.com/open-policy-agent/conftest)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/conftest?style=social&color=white)](https://github.com/open-policy-agent/conftest/stargazers)  
+  Open-source utility built on OPA/Rego for writing and running automated policy-as-code tests against structured configuration files (Terraform, Kubernetes, Dockerfiles, JSON/YAML).
+
+- **[Batfish](https://github.com/batfish/batfish)** [![GitHub stars](https://img.shields.io/github/stars/batfish/batfish?style=social&color=white)](https://github.com/batfish/batfish/stargazers)  
+  Industry-leading open-source network configuration analysis and formal verification engine that validates firewall ACLs, routing policies, and end-to-end reachability before deployment.
+
+- **[NAPALM](https://github.com/napalm-automation/napalm)** [![GitHub stars](https://img.shields.io/github/stars/napalm-automation/napalm?style=social&color=white)](https://github.com/napalm-automation/napalm/stargazers)  
+  Unified Python multi-vendor network device configuration diffing, policy deployment, and atomic rollback.
+
+- **[Google Capirca](https://github.com/google/capirca)** [![GitHub stars](https://img.shields.io/github/stars/google/capirca?style=social&color=white)](https://github.com/google/capirca/stargazers)  
+  Open-source multi-platform ACL and network security policy compiler translating human-readable service and network definitions into vendor-specific firewall rulesets.
+
+- **[Regula (Fugue)](https://github.com/fugue/regula)** [![GitHub stars](https://img.shields.io/github/stars/fugue/regula?style=social&color=white)](https://github.com/fugue/regula/stargazers)  
+  OPA/Rego-based Infrastructure-as-Code security policy validation across Terraform and CloudFormation.
+
+- **[Kubewarden (CNCF)](https://github.com/kubewarden/kubewarden-controller)** [![GitHub stars](https://img.shields.io/github/stars/kubewarden/kubewarden-controller?style=social&color=white)](https://github.com/kubewarden/kubewarden-controller/stargazers)  
+  WebAssembly-powered Kubernetes policy engine allowing teams to write policies in Rego, Rust, Go, or TypeScript.
+
+- **[Aerleon](https://github.com/aerleon/aerleon)** [![GitHub stars](https://img.shields.io/github/stars/aerleon/aerleon?style=social&color=white)](https://github.com/aerleon/aerleon/stargazers)  
+  Community-maintained successor to Google Capirca providing declarative, policy-as-code firewall rule generation, optimization, and compilation across Palo Alto, Cisco, Juniper, iptables, and cloud platforms.
 
 
 
